@@ -3,7 +3,7 @@
   <img src="./banner.jpg" alt="Profile Banner" width="100%" />
 </p>
 
-<h2 align="center">Vladislav</h2>
+<h2 align="center">Hi, I'm Vladislav👋</h2>
 
 <p align="center">
   <b>Computational Science & AI @ LUT University</b><br />
@@ -18,9 +18,17 @@
 
 ### 👨‍💻 About Me
 
-Currently studying Computational Science at LUT University.
+<p align="center">
+  <b>Computational Science & AI @ LUT University</b><br />
+  Software Developer · Problem Solver · Tech Enthusiast
+</p>
 
-I enjoy solving problems, exploring new technologies, and turning ideas into practical solutions. My interests lie somewhere between software engineering, mathematics, and computational science.
+<p align="center">
+  <sub>
+    Building things with Python, Java, and whatever fits the problem.<br />
+    Always curious, always learning, always ready to explore something new.
+  </sub>
+</p>
 
 ### ⚡ Technologies
 
