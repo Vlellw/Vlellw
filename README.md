@@ -5,7 +5,6 @@
 <h1 align="center">Hi, I'm Vladislav 👋</h1>
 
 <p align="center">
-  <b>Computational Science & AI @ LUT University</b><br />
   Software Engineering · Machine Learning · Scientific Computing
 </p>
 
@@ -13,11 +12,11 @@
 
 ### 👨‍💻 About Me
 
-I enjoy building things with Python, Java, and whatever fits the problem.
+Studying Computational Science & AI at LUT University
 
-I'm interested in software development, problem-solving, and exploring new technologies.
+Mostly working with Python and JavaScript, but open to try any new technology
 
-Always curious, always learning and always ready to explore smth new.
+Always curious, always learning and always ready to explore smth new
 
 ### ⚡ Technologies
 
