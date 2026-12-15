@@ -6,7 +6,7 @@
 <h2 align="center">Vladislav</h2>
 
 <p align="center">
-  <b>Computational Science @ LUT University</b><br />
+  <b>Computational Science & AI @ LUT University</b><br />
   Software Development · Scientific Computing · AI
 </p>
 
