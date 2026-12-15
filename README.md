@@ -45,14 +45,6 @@ I enjoy solving problems, exploring new technologies, and turning ideas into pra
 </p>
 
 ---
-
-<p align="center">
-  <a href="https://github.com/Vlellw?tab=repositories">Repositories</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/Vlellw?tab=stars">Starred</a>
-</p>
-
 <p align="center">
   <i>Always learning. Always building.</i>
 </p>
-```
